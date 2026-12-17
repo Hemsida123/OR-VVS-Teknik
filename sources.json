@@ -1,0 +1,57 @@
+{
+  "domain": "https://orvvs.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://orvvs.se/ws/media-library/5c98f38fd0b24c49aefa47935570b93b/color-logo---no-background.png",
+      "role": "logo",
+      "alt": "",
+      "file": "00-logo.webp",
+      "key": "orvvs"
+    },
+    {
+      "url": "https://orvvs.se/ws/alt-imgs/w1200/7d7e871088213fb9284b7986093f9cdb.webp",
+      "role": "hero",
+      "alt": "Badrumsrenovering ur OR VVS bildmaterial",
+      "file": "01-hero.webp",
+      "key": "orvvs"
+    },
+    {
+      "url": "https://orvvs.se/ws/alt-imgs/w800/493c71bdcdac0449dbd5355f3ffcf766.webp",
+      "role": "photo",
+      "alt": "Badrumsrenovering",
+      "file": "02-photo.webp",
+      "key": "orvvs"
+    },
+    {
+      "url": "https://orvvs.se/ws/media-library/57e5cd971cd74d7db8f5e2afbf02d94e/iye0imqly90.jpeg",
+      "role": "photo",
+      "alt": "Byte av blandare",
+      "file": "03-photo.webp",
+      "key": "orvvs"
+    },
+    {
+      "url": "https://orvvs.se/ws/media-library/0bd13be7e98049b6b22b526d1bc9d74d/u0jpgktmtwe.jpeg",
+      "role": "photo",
+      "alt": "Undercentral pannrum",
+      "file": "04-photo.webp",
+      "key": "orvvs"
+    },
+    {
+      "url": "https://orvvs.se/ws/media-library/763a8873dfa94ef59d0923b5f5c61330/wzijll4kb-4.jpeg",
+      "role": "photo",
+      "alt": "Köksrenovering",
+      "file": "05-photo.webp",
+      "key": "orvvs"
+    }
+  ],
+  "rating": [
+    5.0,
+    1,
+    "ChIJGeZxtGv5kGERde5Ndw0nIOw"
+  ],
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": "https://orvvs.se/om-oss/",
+  "video": null
+}
